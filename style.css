@@ -1,0 +1,36 @@
+ /* Estilos generales */
+ 
+ body {
+     font-family: Arial, sans-serif;
+     background-color: #f9f9f9;
+     text-align: center;
+     margin: 20px;
+ }
+ /* Encabezado */
+ 
+ h1 {
+     color: darkblue;
+ }
+ /* Imagen */
+ 
+ img {
+     width: 300px;
+     border-radius: 10px;
+ }
+ /* Tablas */
+ 
+ table {
+     margin: 20px auto;
+     border-collapse: collapse;
+     width: 50%;
+ }
+ 
+ th,
+ td {
+     border: 1px solid black;
+     padding: 10px;
+ }
+ 
+ th {
+     background-color: lightblue;
+ }
